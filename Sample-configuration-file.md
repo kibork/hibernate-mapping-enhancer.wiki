@@ -15,3 +15,6 @@ Place the following file on your class path: HibernateEnhancedMappingService.pro
     org.hibernate.enhanced.EnhancedMappingService.createIndexOnEnums=true
     #A coma separated list, of regular expression to filter columns from indexing. Matching TableName.ColumnName 
     org.hibernate.enhanced.EnhancedMappingService.createIndexOnEnums.excludeColumns=
+
+
+Download [sample configuration file](https://github.com/kibork/hibernate-mapping-enhancer/blob/master/src/test/resources/HibernateEnhancedMappingService.properties)
