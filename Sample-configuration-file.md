@@ -4,15 +4,16 @@ In order to have more control and exclude specific columns please create the con
 
 Place the following file on your class path: HibernateEnhancedMappingService.properties
 
-Sample
-`
-#Enable or disable index generation on Foreign Keys
-org.hibernate.enhanced.EnhancedMappingService.createIndexOnForeignKeys=true
-#A coma separated list, of regular expression to filter columns from indexing. Matching TableName.ColumnName 
-org.hibernate.enhanced.EnhancedMappingService.createIndexOnForeignKeys.excludeColumns=Domain_Users\\.users_id
+### Sample
 
-#Enable or disable index generation on enumerated columns
-org.hibernate.enhanced.EnhancedMappingService.createIndexOnEnums=true
-#A coma separated list, of regular expression to filter columns from indexing. Matching TableName.ColumnName 
-org.hibernate.enhanced.EnhancedMappingService.createIndexOnEnums.excludeColumns=
+`
+    # Enable or disable index generation on Foreign Keys
+    org.hibernate.enhanced.EnhancedMappingService.createIndexOnForeignKeys=true
+    ### A coma separated list, of regular expression to filter columns from indexing. Matching     TableName.ColumnName 
+    org.hibernate.enhanced.EnhancedMappingService.createIndexOnForeignKeys.excludeColumns=Domain_Users\\.users_id
+
+    #Enable or disable index generation on enumerated columns
+    org.hibernate.enhanced.EnhancedMappingService.createIndexOnEnums=true
+    #A coma separated list, of regular expression to filter columns from indexing. Matching TableName.ColumnName 
+    org.hibernate.enhanced.EnhancedMappingService.createIndexOnEnums.excludeColumns=
 `
