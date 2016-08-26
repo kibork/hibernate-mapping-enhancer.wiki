@@ -5,7 +5,6 @@ In order to have more control and exclude specific columns please create the con
 Place the following file on your class path: HibernateEnhancedMappingService.properties
 
 ### Sample
-`
     
     # Enable or disable index generation on Foreign Keys
     org.hibernate.enhanced.EnhancedMappingService.createIndexOnForeignKeys=true
@@ -16,4 +15,3 @@ Place the following file on your class path: HibernateEnhancedMappingService.pro
     org.hibernate.enhanced.EnhancedMappingService.createIndexOnEnums=true
     #A coma separated list, of regular expression to filter columns from indexing. Matching TableName.ColumnName 
     org.hibernate.enhanced.EnhancedMappingService.createIndexOnEnums.excludeColumns=
-`
